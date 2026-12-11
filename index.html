@@ -4,303 +4,294 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Malsha Nethmini | Data Science Portfolio</title>
-<meta name="description" content="Data science student from Sri Lanka building end-to-end machine learning projects and live apps.">
+<meta name="description" content="Data science undergraduate from Sri Lanka building end-to-end machine learning projects and live apps.">
+<meta property="og:title" content="Malsha Nethmini | Data Science Portfolio">
+<meta property="og:description" content="End-to-end machine learning projects, from data cleaning and modelling to deployed web apps.">
+<meta property="og:image" content="https://github.com/sirimanna2002.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%8A%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#F6F8FC; --surface:#FFFFFF; --ink:#131C2E; --muted:#55627A; --line:#DDE3EE;
-  --a1:#4F46E5; --a2:#0F766E; --on:#FFFFFF; --chip:#EAEFFA; --glow1:rgba(79,70,229,.14); --glow2:rgba(15,118,110,.12);
-  --grad:linear-gradient(135deg,var(--a1),var(--a2));
-  --head:'Sora','Segoe UI',Arial,sans-serif; --body:'Source Sans 3','Segoe UI',Arial,sans-serif;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#0B1220;--surface:#121B2E;--ink:#EAF0FA;--muted:#9AA8BF;--line:#22304A;--a1:#818CF8;--a2:#5EEAD4;--on:#0B1220;--chip:#1A2740;--glow1:rgba(129,140,248,.18);--glow2:rgba(94,234,212,.12)}
-}
-:root[data-theme="dark"]{--bg:#0B1220;--surface:#121B2E;--ink:#EAF0FA;--muted:#9AA8BF;--line:#22304A;--a1:#818CF8;--a2:#5EEAD4;--on:#0B1220;--chip:#1A2740;--glow1:rgba(129,140,248,.18);--glow2:rgba(94,234,212,.12)}
+:root{--bg:#060B17;--surface:#0C1428;--ink:#EAF1FF;--muted:#93A4C3;--line:#1B2A47;--a1:#A78BFA;--a2:#22D3EE;--on:#06101F;--chip:#111C36;--top:#0B1530;--glow:rgba(34,211,238,.12);--grad:linear-gradient(135deg,var(--a1),var(--a2));--head:'Sora','Segoe UI',Arial,sans-serif;--body:'Source Sans 3','Segoe UI',Arial,sans-serif}
+:root[data-theme="light"]{--bg:#F4F7FB;--surface:#FFF;--ink:#0F1A2E;--muted:#556178;--line:#DCE2EC;--a1:#6D4AE0;--a2:#0E7490;--on:#FFF;--chip:#EAEFF9;--top:#E8EDFA;--glow:rgba(109,74,224,.13)}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:clamp(17px,.3vw + 15.5px,20px)/1.65 var(--body)}
 a{color:var(--a1)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--a2);outline-offset:3px;border-radius:8px}
-.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{font-family:var(--head);font-weight:700;color:var(--ink);text-decoration:none}
-nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;align-items:center}
-nav ul a{color:var(--muted);text-decoration:none;font-weight:600;font-size:16px}
-nav ul a:hover{color:var(--ink)}
-#theme{background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 14px;font:600 14px var(--body);cursor:pointer}
-
-.hero{background:radial-gradient(600px 300px at 85% 10%,var(--glow1),transparent),radial-gradient(500px 300px at 10% 90%,var(--glow2),transparent)}
-.hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:64px}
-.status{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:15px;font-weight:600;margin-bottom:20px}
-.status i{width:9px;height:9px;border-radius:50%;background:#22C55E;display:inline-block}
-h1{font-family:var(--head);font-weight:700;font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.15;margin:0 0 20px;letter-spacing:-.02em}
-.hero p{color:var(--muted);margin:0 0 28px;max-width:34em;font-size:1.1rem}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font:700 1.05rem var(--head);color:var(--ink);text-decoration:none}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;align-items:center}
+nav ul a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.9rem;padding:4px 0;border-bottom:2px solid transparent}
+nav ul a:hover,nav ul a.on{color:var(--ink);border-color:var(--a1)}
+nav ul a.cv{border:1px solid var(--line);border-radius:8px;padding:6px 14px;color:var(--ink);background:var(--surface)}
+#theme{background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 14px;font:600 .8rem var(--body);cursor:pointer}
+.hero{position:relative;overflow:hidden;background:radial-gradient(700px 360px at 85% 0,var(--glow),transparent)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(var(--line) 1.4px,transparent 1.4px) 0 0/28px 28px;-webkit-mask-image:radial-gradient(ellipse at 78% 40%,#000 5%,transparent 68%);mask-image:radial-gradient(ellipse at 78% 40%,#000 5%,transparent 68%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:center;padding-top:clamp(56px,9vw,120px);padding-bottom:clamp(56px,8vw,110px)}
+.status{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.85rem;font-weight:600;margin-bottom:22px}
+.status i{width:9px;height:9px;border-radius:50%;background:#22C55E}
+h1{font:700 clamp(2.4rem,5.4vw,4.4rem)/1.08 var(--head);margin:0 0 12px;letter-spacing:-.03em}
+.tag{font:500 clamp(1.15rem,2vw,1.6rem)/1.35 var(--head);margin:0 0 20px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content}
+.hero p.lead{color:var(--muted);margin:0 0 30px;max-width:36em;font-size:1.08rem}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--surface)}
+.btn{display:inline-flex;align-items:center;padding:12px 24px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--surface)}
 .btn.primary{background:var(--grad);color:var(--on);border-color:transparent}
 .btn:hover{filter:brightness(1.07)}
-.photo{justify-self:center;width:min(280px,70vw);aspect-ratio:1;border-radius:50%;padding:5px;background:var(--grad)}
-.photo img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;background:var(--surface)}
-
-.role{font-family:var(--head);font-weight:500;font-size:clamp(1.1rem,2.4vw,1.45rem);margin:0 0 18px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content}
-
-
-section{padding:60px 0;border-top:1px solid var(--line)}
-h2{font-family:var(--head);font-size:1.7rem;margin:0 0 8px;letter-spacing:-.01em}
-.sub{color:var(--muted);margin:0 0 28px}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
-.filters button{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:8px 16px;border-radius:999px;font:600 15px var(--body);cursor:pointer}
-.filters button[aria-pressed="true"]{background:var(--grad);color:var(--on);border-color:transparent}
-.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
-.card:hover{transform:translateY(-3px);border-color:var(--a1)}
-.card[hidden]{display:none}
-.band{background:var(--grad);color:var(--on);padding:22px 26px;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
-.band b{font-family:var(--head);font-size:1.5rem}
-.band span{font-weight:600;font-size:15px}
-.body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
-.card h3{font-family:var(--head);font-size:1.2rem;margin:0 0 6px}
-.what{margin:0 0 14px;color:var(--muted)}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0;list-style:none}
-.tags li{background:var(--chip);border-radius:6px;padding:2px 10px;font-size:14px;font-weight:600}
-.more{margin:0 0 16px;padding-left:20px}
-.more[hidden]{display:none}
-.more li{margin-bottom:6px}
-.actions{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.toggle{background:none;border:none;color:var(--a1);font:600 16px var(--body);cursor:pointer;padding:0;margin-right:6px}
-.pill{font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:6px 14px;color:var(--ink)}
+.ico{width:18px;height:18px;margin-right:8px;fill:currentColor}
+.photo{justify-self:center;width:min(380px,72vw);aspect-ratio:1;border-radius:50%;padding:6px;background:var(--grad);box-shadow:0 30px 80px var(--glow)}
+.photo img{width:100%;height:100%;border-radius:inherit;object-fit:cover;object-position:50% 22%;display:block;background:var(--surface)}
+section{padding:clamp(56px,8vw,104px) 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(1.7rem,3vw,2.4rem)/1.2 var(--head);margin:0 0 8px;letter-spacing:-.02em}
+h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:var(--grad);margin-top:12px}
+.sub{color:var(--muted);margin:16px 0 36px;max-width:40em}
+.about{display:grid;gap:56px;grid-template-columns:1.35fr 1fr}
+.about .big{font:500 clamp(1.25rem,2vw,1.6rem)/1.45 var(--head);margin:0 0 20px}
+.about p{margin:0 0 16px;color:var(--muted)}
+.bring{display:grid;gap:14px;margin-top:28px}
+.bring div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+.bring strong{display:block;font-family:var(--head);font-size:1rem;margin-bottom:2px}
+.bring span{color:var(--muted);font-size:.95rem}
+.facts{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:8px 26px;align-self:start;box-shadow:0 20px 50px var(--glow)}
+.facts div{padding:16px 0;border-bottom:1px solid var(--line)}
+.facts div:last-child{border:0}
+.facts small{display:block;color:var(--a1);font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+.facts strong{display:block;font-family:var(--head);font-size:1rem;line-height:1.35;margin:2px 0}
+.facts span{color:var(--muted);font-size:.92rem}
+.phead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:28px}
+.phead h2{margin:0}.phead h2 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.phead .sub{margin:16px 0 0}
+.count{text-align:right}.count b{display:block;font:700 2.6rem/1 var(--head);color:var(--a2)}.count span{font-size:.72rem;letter-spacing:.14em;color:var(--muted)}
+.bar2{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin-bottom:28px}
+.filters{display:flex;flex-wrap:wrap;gap:6px}
+.filters button{border:1px solid transparent;background:none;color:var(--muted);padding:8px 16px;border-radius:10px;font:600 .9rem var(--body);cursor:pointer}
+.filters button:hover{color:var(--ink)}
+.filters button[aria-pressed="true"]{color:var(--ink);background:var(--surface);border-color:var(--a2)}
+#q{width:min(100%,260px);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 14px;color:var(--ink);font:.9rem var(--body)}
+#q:focus{outline:2px solid var(--a2)}
+.list{display:grid;gap:24px;grid-template-columns:repeat(3,1fr)}
+.pc{position:relative;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;cursor:pointer;transition:transform .25s,box-shadow .25s,border-color .25s}
+.pc:hover{transform:translateY(-6px);border-color:var(--a2);box-shadow:0 22px 56px var(--glow)}
+.pc[hidden]{display:none}
+.top{position:relative;height:190px;color:var(--a2);background:linear-gradient(160deg,var(--top),var(--surface) 70%);overflow:hidden;border-bottom:1px solid var(--line)}
+.top::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/28px 28px;opacity:.55;-webkit-mask-image:radial-gradient(circle at 50% 45%,#000,transparent 75%);mask-image:radial-gradient(circle at 50% 45%,#000,transparent 75%)}
+.top::after{content:"";position:absolute;width:200px;height:200px;right:-60px;top:-80px;border-radius:50%;background:var(--a1);opacity:.16;filter:blur(30px)}
+.lab{position:absolute;left:18px;top:16px;font-size:.68rem;font-weight:600;letter-spacing:.1em;color:var(--ink);z-index:1}
+.top svg{position:absolute;left:50%;top:47%;width:58%;height:84px;transform:translate(-50%,-50%);overflow:visible;transition:transform .4s}
+.pc:hover .top svg{transform:translate(-50%,-50%) scale(1.07)}
+.top svg *{stroke:currentColor;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.top svg .f{fill:currentColor;stroke:none}
+.top svg .v{color:var(--a1)}
+.cap{position:absolute;left:18px;bottom:14px;z-index:1}.cap small{display:block;color:var(--muted);font-size:.72rem}.cap b{font-size:.86rem;color:var(--ink)}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.5s ease .25s}
+.in .draw{stroke-dashoffset:0}
+.bar{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.in .bar{transform:scaleY(1)}
+.in .bar:nth-of-type(2){transition-delay:.1s}.in .bar:nth-of-type(3){transition-delay:.2s}.in .bar:nth-of-type(4){transition-delay:.3s}
+.pt{opacity:0;transition:opacity .5s .9s}.in .pt{opacity:1}
+.bd{padding:20px 22px 20px;display:flex;flex-direction:column;flex:1}
+.row{display:flex;justify-content:space-between;font-size:.76rem;margin-bottom:12px}.row .cat{color:var(--a2);font-weight:600}.row .dt{color:var(--muted)}
+.pc h3{display:flex;justify-content:space-between;gap:10px;font:700 1.15rem/1.3 var(--head);margin:0 0 4px}
+.pc h3 i{font-style:normal;color:var(--muted);transition:color .2s,transform .2s}.pc:hover h3 i{color:var(--a2);transform:translate(2px,-2px)}
+.subt{margin:0 0 12px;color:var(--muted);font-size:.8rem}
+.desc{margin:0 0 16px;color:var(--muted);font-size:.9rem;line-height:1.6}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:8px;padding:2px 10px;font-size:.72rem;font-weight:600;background:var(--chip)}
+.ft{margin-top:auto;border-top:1px solid var(--line);padding-top:14px;display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted)}
+.go{width:30px;height:30px;border-radius:50%;border:1px solid var(--a2);background:none;color:var(--a2);cursor:pointer;font-size:1rem;transition:background .2s,color .2s}
+.pc:hover .go{background:var(--a2);color:var(--on)}
+.pill{font-weight:600;font-size:.88rem;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:7px 15px;color:var(--ink);display:inline-block}
 .pill.live{background:var(--grad);color:var(--on);border-color:transparent}
-
-.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));list-style:none;padding:0;margin:0;counter-reset:s}
-.steps li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;counter-increment:s}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--grad);color:var(--on);font:700 15px var(--head);margin-bottom:12px}
-.steps strong{display:block;font-family:var(--head);margin-bottom:4px}
-.steps span{color:var(--muted);font-size:16px}
-
-.two{display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
-.cert{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--a1);border-radius:12px;padding:16px 22px;margin-top:20px}
-.cert strong{display:block;font-family:var(--head)}
-.cert span{color:var(--muted);font-size:16px}
-.sk{margin-bottom:16px}
-.sk h3{font-family:var(--head);font-size:1rem;margin:0 0 8px}
+dialog{border:1px solid var(--line);border-radius:22px;background:var(--surface);color:var(--ink);width:min(640px,92vw);padding:0;box-shadow:0 30px 90px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(3,7,16,.7);backdrop-filter:blur(4px)}
+.dh{display:flex;justify-content:space-between;gap:16px;padding:24px 28px 8px}
+.dh small{color:var(--a2);font-weight:600}.dh h3{font:700 1.35rem/1.3 var(--head);margin:4px 0 0}
+.x{background:none;border:1px solid var(--line);color:var(--ink);border-radius:50%;width:36px;height:36px;font-size:1.2rem;cursor:pointer;flex:none}
+#db{padding:8px 28px 28px}#db .res{background:var(--chip);border-left:4px solid var(--a2);border-radius:10px;padding:12px 16px;margin:8px 0 16px}
+#db ul{padding-left:20px;margin:0 0 20px;color:var(--muted)}#db li{margin-bottom:6px}#db .links{display:flex;flex-wrap:wrap;gap:10px}
+.skgrid{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}
+.sk{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.sk h3{font:700 1rem var(--head);margin:0 0 12px}
 .skills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
-.skills li{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:4px 12px;font-weight:600;font-size:16px}
-
-.cta{background:var(--grad);color:var(--on);border-radius:20px;padding:44px 32px;text-align:center}
-.cta h2{margin-bottom:10px}
-.cta p{margin:0 auto 24px;max-width:30em}
-.cta .btn{background:var(--on);color:var(--ink);border:none}
-:root:not([data-theme="dark"]) .cta .btn{color:#131C2E;background:#fff}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cta .btn{color:#EAF0FA}}
-:root[data-theme="dark"] .cta .btn{color:#EAF0FA}
-.cta .btns{justify-content:center}
-footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 0 44px;color:var(--muted);font-size:15px}
-@media (max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-top:44px}.photo{order:-1;width:170px;justify-self:start}nav li.hide-sm{display:none}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
-
-.hero{position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--line) 1.4px,transparent 1.4px);background-size:26px 26px;-webkit-mask-image:radial-gradient(ellipse at 75% 35%,#000 5%,transparent 70%);mask-image:radial-gradient(ellipse at 75% 35%,#000 5%,transparent 70%);pointer-events:none}
-.hero .wrap{position:relative}
-.photo{box-shadow:0 24px 70px var(--glow1),0 0 0 10px var(--glow2)}
-h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:var(--grad);margin-top:10px}
-h2+.sub{margin-top:14px}
-.cta h2::after{display:none}
-.ico{width:18px;height:18px;vertical-align:-3px;margin-right:8px;fill:currentColor}
-.card:hover{box-shadow:0 14px 40px var(--glow1)}
-.card.featured{grid-column:1/-1;flex-direction:row}
-.card.featured .band{flex-direction:column;justify-content:center;align-items:flex-start;gap:6px;min-width:250px}
-.card.featured .band b{font-size:2.2rem}
-.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
-.reveal.in{opacity:1;transform:none}
-@media (max-width:760px){.card.featured{flex-direction:column}.card.featured .band{flex-direction:row;align-items:baseline}.card.featured .band b{font-size:1.5rem}}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+.skills li{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:3px 12px;font-weight:600;font-size:.9rem}
+.cta{position:relative;overflow:hidden;display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,5vw,64px);align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:clamp(30px,5vw,64px)}
+.cta::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 260px at 0 0,var(--glow),transparent),radial-gradient(420px 240px at 100% 100%,rgba(167,139,250,.16),transparent),linear-gradient(var(--line) 1px,transparent 1px) 0 0/30px 30px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/30px 30px;-webkit-mask-image:linear-gradient(135deg,#000,transparent 85%);mask-image:linear-gradient(135deg,#000,transparent 85%);opacity:.7;pointer-events:none}
+.cta>*{position:relative}
+.cta small{color:var(--a2);font-weight:600;letter-spacing:.12em;font-size:.75rem}
+.cta h2{margin:6px 0 0}.cta h2 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cta p{color:var(--muted);margin:16px 0 28px;max-width:30em}
+.ways{display:grid;gap:12px}
+.way{display:flex;align-items:center;gap:16px;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink);text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s}
+.way:hover{transform:translateX(6px);border-color:var(--a2);box-shadow:0 12px 34px var(--glow)}
+.way .ic{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--chip);color:var(--a2);border:1px solid var(--line)}
+.way .ic svg{width:22px;height:22px;fill:currentColor}.way .ic svg.st{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.way small{display:block;letter-spacing:.08em;font-size:.7rem;color:var(--muted)}
+.way b{font-size:.95rem;word-break:break-all}
+.way i{margin-left:auto;font-style:normal;color:var(--muted);transition:color .2s,transform .2s}.way:hover i{color:var(--a2);transform:translate(2px,-2px)}
+main{padding-bottom:clamp(48px,7vw,96px)}
+.reveal{opacity:0}
+.reveal.in{opacity:1;animation:rise .75s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+@media (max-width:1000px){.list{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){.hero .wrap,.about,.skgrid,.cta{grid-template-columns:1fr}.photo{order:-1;width:190px;justify-self:start}nav li.hide-sm{display:none}}
+@media (max-width:640px){.list{grid-template-columns:1fr}.phead{flex-direction:column;align-items:flex-start}.count{text-align:left}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pc,.draw,.bar,.pt{transition:none}.reveal.in{animation:none}.draw{stroke-dashoffset:0}.bar{transform:none}.pt{opacity:1}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><nav aria-label="Main">
-  <a class="brand" href="#top">Malsha Nethmini</a>
-  <ul>
-    <li class="hide-sm"><a href="#projects">Projects</a></li>
-    <li class="hide-sm"><a href="#process">How I work</a></li>
-    <li class="hide-sm"><a href="#about">About</a></li>
-    <li class="hide-sm"><a href="#contact">Contact</a></li>
-    <li><button id="theme" type="button" aria-label="Switch between light and dark theme">Dark mode</button></li>
-  </ul>
+<a class="brand" href="#top">Malsha Nethmini</a>
+<ul>
+<li class="hide-sm"><a href="#about">About</a></li>
+<li class="hide-sm"><a href="#projects">Projects</a></li>
+<li class="hide-sm"><a href="#skills">Skills</a></li>
+<li class="hide-sm"><a href="#contact">Contact</a></li>
+<li class="hide-sm"><a class="cv" href="Malsha_CV.pdf">Resume</a></li>
+<li><button id="theme" type="button" aria-label="Switch between light and dark theme">Dark mode</button></li>
+</ul>
 </nav></div></header>
 
 <main id="top">
-  <div class="hero"><div class="wrap">
-    <div>
-      <div class="status"><i></i>Open to internships</div>
-      <h1>Malsha Nethmini</h1>
-      <p>Undergraduate at Sabaragamuwa University of Sri Lanka, studying data science. I build end-to-end machine learning projects, from data cleaning and modelling to deployed web apps, and I'm looking for an internship where I can grow as a data professional.</p>
-      <div class="btns">
-        <a class="btn primary" href="#projects">View my projects</a>
-        <!-- Put your CV in the same folder, named Malsha_CV.pdf -->
-        <a class="btn" href="Malsha_CV.pdf">Download CV</a>
-        <a class="btn" href="https://www.linkedin.com/in/malsha-nethmini-vk/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>LinkedIn</a>
-        <a class="btn" href="https://github.com/sirimanna2002"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>GitHub</a>
-      </div>
-    </div>
-    <div class="photo"><img src="https://github.com/sirimanna2002.png" alt="Portrait of Malsha Nethmini" onerror="this.style.display='none'"></div>
-  </div></div>
+<div class="hero"><div class="wrap">
+<div>
+<div class="status"><i></i>Open to internships</div>
+<h1>Malsha Nethmini</h1>
+<div class="tag">Data Science Undergraduate</div>
+<p class="lead">I turn raw data into machine learning projects that work, from cleaning and modelling to live web apps. Currently studying at Sabaragamuwa University of Sri Lanka and looking for a data science, analytics or machine learning internship.</p>
+<div class="btns">
+<a class="btn primary" href="#projects">View my projects</a>
+<a class="btn" href="Malsha_CV.pdf">Download CV</a>
+<a class="btn" href="https://www.linkedin.com/in/malsha-nethmini-vk/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>LinkedIn</a>
+<a class="btn" href="https://github.com/sirimanna2002"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>GitHub</a>
+</div>
+</div>
+<div class="photo"><img src="https://github.com/sirimanna2002.png" alt="Portrait of Malsha Nethmini" onerror="this.style.display='none'"></div>
+</div></div>
 
-  <section id="projects"><div class="wrap">
-    <h2>Projects</h2>
-    <p class="sub">Pick a topic to filter. Open "More details" to see how each one was built.</p>
-    <div class="filters" role="group" aria-label="Filter projects">
-      <button type="button" data-f="all" aria-pressed="true">All</button>
-      <button type="button" data-f="ml" aria-pressed="false">Machine learning</button>
-      <button type="button" data-f="deploy" aria-pressed="false">Live apps</button>
-    </div>
-    <div class="grid">
-      <article class="card featured" data-cat="ml deploy">
-        <div class="band"><b>SL Property Price Predictor</b><span>Price prediction</span></div>
-        <div class="body">
-          <h3>Sri Lankan Property Price Predictor</h3>
-          <p class="what">Enter a property's type, location and size and get an estimated price in rupees.</p>
-          <ul class="tags"><li>Python</li><li>Random Forest</li><li>FastAPI</li><li>Streamlit</li></ul>
-          <ul class="more" hidden>
-            <li>Cleaned a public property ads dataset down to 151,687 sale listings (land, houses, apartments).</li>
-            <li>Random Forest scored R² 0.81 overall: houses 0.80, apartments 0.73, land 0.52.</li>
-            <li>API runs on Railway, web app on Streamlit Community Cloud.</li>
-          </ul>
-          <div class="actions">
-            <button class="toggle" type="button" aria-expanded="false">More details</button>
-            <!-- Replace # with your Streamlit app link -->
-            <a class="pill live" href="https://sl-property-price-predictor.streamlit.app/">Live app</a>
-            <a class="pill" href="https://github.com/sirimanna2002/sl-property-price-predictor">GitHub</a>
-          </div>
-        </div>
-      </article>
+<section id="about"><div class="wrap">
+<h2>About me</h2>
+<div class="about" style="margin-top:32px">
+<div>
+<p class="big">I'm a data science undergraduate who builds the whole thing: the data pipeline, the model, and the app people actually use.</p>
+<p>I'm studying for a BSc Honours in Data Science at Sabaragamuwa University of Sri Lanka. My projects cover NLP, deep learning, classical machine learning and graph theory, and each one ends as something you can open, run and check on GitHub.</p>
+<p>I care about results I can defend. That means error analysis, bias audits and written limitations next to the headline numbers. I'm now looking for an internship where I can apply this to real business problems and learn from an experienced team.</p>
+<div class="bring">
+<div><strong>End-to-end ownership</strong><span>Raw data and feature engineering through to a deployed API and web app (FastAPI, Streamlit, Railway).</span></div>
+<div><strong>Honest evaluation</strong><span>Model comparisons, confusion matrices, fairness checks and clearly stated limits, not just one accuracy figure.</span></div>
+<div><strong>Research and clear writing</strong><span>A full graph theory report with literature review, plus documented code and READMEs on every project.</span></div>
+</div>
+</div>
+<aside class="facts" aria-label="Quick facts">
+<div><small>Education</small><strong>BSc Honours in Data Science</strong><span>Sabaragamuwa University of Sri Lanka, expected graduation 2028</span></div>
+<div><small>Certification</small><strong>Certified AI and ML Engineer</strong><span>IJSE, November 2025 to April 2026</span></div>
+<div><small>Achievement</small><strong>Data Storm 7.0, Top 30</strong><span>36-hour inter-university hackathon by the University of Moratuwa, with OCTAVE and John Keells Group</span></div>
+<div><small>Looking for</small><strong>Data science, analytics or ML internship</strong><span>Based in Sri Lanka</span></div>
+</aside>
+</div>
+</div></section>
 
-      <article class="card" data-cat="ml deploy">
-        <div class="band"><b>Fair AI</b><span>Bias audit</span></div>
-        <div class="body">
-          <h3>FairVision: Fairness in Age Prediction</h3>
-          <p class="what">A face-image classifier that predicts age group, checked for bias across race and age, then improved.</p>
-          <ul class="tags"><li>PyTorch</li><li>CNN</li><li>FairFace</li><li>Streamlit</li></ul>
-          <ul class="more" hidden>
-            <li>Trained a baseline CNN and measured how accuracy differs between groups.</li>
-            <li>Tested two fixes: class-weighted loss and race by age oversampling.</li>
-            <li>Built a Streamlit demo using the oversampling model.</li>
-          </ul>
-          <div class="actions">
-            <button class="toggle" type="button" aria-expanded="false">More details</button>
-            <a class="pill live" href="https://fairvision-demo-equyuahjjcnmz8ov6duzfm.streamlit.app/">Live app</a>
-            <a class="pill" href="https://github.com/sirimanna2002/fairvision-app">GitHub</a>
-          </div>
-        </div>
-      </article>
+<section id="projects"><div class="wrap">
+<div class="phead"><div><h2>Projects built to <em>be used.</em></h2><p class="sub">Five end-to-end projects, newest first. Open any card for the results, the method and the links.</p></div>
+<div class="count"><b id="cnt">05</b><span>PROJECTS</span></div></div>
+<div class="bar2"><div class="filters" role="group" aria-label="Filter projects">
+<button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="live" aria-pressed="false">Live apps</button><button type="button" data-f="ml" aria-pressed="false">Machine learning</button><button type="button" data-f="research" aria-pressed="false">Research</button></div>
+<input id="q" type="search" placeholder="Search projects..." aria-label="Search projects"></div>
+<div class="list">
+<article class="pc" data-cat="live ml">
+<div class="top"><span class="lab">NLP / SENTIMENT ANALYSIS</span><svg viewBox="0 0 300 100" aria-hidden="true"><rect class="bar f" x="30" y="50" width="40" height="50" opacity=".45"/><rect class="bar f" x="85" y="44" width="40" height="56" opacity=".45"/><rect class="bar f" x="140" y="38" width="40" height="62" opacity=".45"/><rect class="bar f v" x="215" y="10" width="40" height="90"/></svg><div class="cap"><small>Model comparison</small><b>BERT vs Traditional ML</b></div></div>
+<div class="bd"><div class="row"><span class="cat">Machine Learning</span><span class="dt">Nov 2026</span></div>
+<h3>Social Media Sentiment Analysis Dashboard<i aria-hidden="true">↗</i></h3><p class="subt">BERT against Naive Bayes, Logistic Regression and SVM</p><p class="desc">A dashboard that compares traditional models with a fine-tuned BERT model on 50,000 tweets and predicts the sentiment of any text.</p>
+<ul class="tags"><li>Python</li><li>scikit-learn</li><li>PyTorch</li><li>Hugging Face</li><li>Streamlit</li></ul><div class="ft"><span>View project details</span><button class="go" type="button" aria-label="Open details: Social Media Sentiment Analysis Dashboard">→</button></div></div>
+<div class="detail" hidden><p class="res"><b>Key result:</b> BERT reached 83.1% accuracy (F1 83.8%), against 75.6% for the best traditional model.</p><ul><li>Compared Naive Bayes, Logistic Regression and SVM with a fine-tuned BERT model on Sentiment140 tweets.</li><li>Evaluated with accuracy, precision, recall, F1-score and confusion matrices, and analysed misclassified tweets.</li><li>Streamlit dashboard with model comparison, error analysis and live prediction, using a BERT model hosted on Hugging Face.</li></ul><div class="links"><a class="pill live" href="https://nlp-sentiment-analysis-bert-fahxl47vwczqc44iyxgizg.streamlit.app/">Live app</a><a class="pill" href="https://github.com/sirimanna2002/NLP-Sentiment-Analysis-BERT">GitHub</a><a class="pill" href="https://huggingface.co/MalshaVK/bert-sentiment140">Hugging Face model</a></div></div>
+</article>
+<article class="pc" data-cat="live ml">
+<div class="top"><span class="lab">REGRESSION / REAL ESTATE</span><svg viewBox="0 0 300 100" aria-hidden="true"><path class="draw" pathLength="1" d="M10 88 C70 80 110 56 160 44 S250 18 290 10"/><circle class="pt f" cx="40" cy="84" r="4"/><circle class="pt f v" cx="95" cy="66" r="4"/><circle class="pt f" cx="150" cy="50" r="4"/><circle class="pt f v" cx="205" cy="30" r="4"/><circle class="pt f" cx="262" cy="16" r="4"/></svg><div class="cap"><small>Price estimation</small><b>Sri Lankan Listings</b></div></div>
+<div class="bd"><div class="row"><span class="cat">Machine Learning</span><span class="dt">Oct 2026</span></div>
+<h3>Sri Lankan Property Price Predictor<i aria-hidden="true">↗</i></h3><p class="subt">Property price estimation web app</p><p class="desc">Enter a property's type, location and size and get an estimated price in rupees, powered by a Random Forest model.</p>
+<ul class="tags"><li>Python</li><li>Random Forest</li><li>FastAPI</li><li>Streamlit</li><li>Railway</li></ul><div class="ft"><span>View project details</span><button class="go" type="button" aria-label="Open details: Sri Lankan Property Price Predictor">→</button></div></div>
+<div class="detail" hidden><p class="res"><b>Key result:</b> Random Forest scored R² 0.81 on 149,635 cleaned listings (average error about Rs 5.26M).</p><ul><li>Cleaned 200K+ raw ikman.lk ads (Kaggle) down to 149,635 real listings.</li><li>Engineered features from messy price formats and nested JSON, including converting per-perch land prices to total price.</li><li>R² by type: houses 0.80, apartments 0.73, land 0.52.</li><li>REST API on Railway, web app on Streamlit Community Cloud.</li></ul><div class="links"><a class="pill live" href="https://sl-property-price-predictor.streamlit.app/">Live app</a><a class="pill" href="https://github.com/sirimanna2002/sl-property-price-predictor">GitHub</a></div></div>
+</article>
+<article class="pc" data-cat="ml research">
+<div class="top"><span class="lab">GRAPH THEORY / TRANSPORT</span><svg viewBox="0 0 300 100" aria-hidden="true"><path class="draw" pathLength="1" d="M30 70 L100 30 L170 62 L250 24 M100 30 L120 88 L170 62 L215 90 L250 24 M30 70 L120 88"/><circle class="pt f" cx="30" cy="70" r="6"/><circle class="pt f v" cx="100" cy="30" r="6"/><circle class="pt f" cx="170" cy="62" r="6"/><circle class="pt f v" cx="250" cy="24" r="6"/><circle class="pt f" cx="120" cy="88" r="6"/><circle class="pt f v" cx="215" cy="90" r="6"/></svg><div class="cap"><small>Network resilience</small><b>Colombo Bus and Train</b></div></div>
+<div class="bd"><div class="row"><span class="cat">Research</span><span class="dt">Oct 2026</span></div>
+<h3>Bus Route Prioritization under Fuel Shortage<i aria-hidden="true">↗</i></h3><p class="subt">Graph-based route selection for Colombo</p><p class="desc">Which bus routes should keep running when fuel shortages force cuts, so that most places stay reachable?</p>
+<ul class="tags"><li>Python</li><li>NetworkX</li><li>Graph theory</li><li>Report</li></ul><div class="ft"><span>View project details</span><button class="go" type="button" aria-label="Open details: Bus Route Prioritization under Fuel Shortage">→</button></div></div>
+<div class="detail" hidden><p class="res"><b>Key result:</b> With half the routes running, greedy selection keeps 79.2% of stop pairs connected, against 51.5% for random.</p><ul><li>Modelled 64 stops, 31 bus routes and 3 train lines as a graph, with trains as a fixed backbone.</li><li>Compared random, longest-first, centrality-first and greedy selection.</li><li>Greedy matched an exhaustive search for up to 7 routes, and full connectivity needs only 23 of 31 routes.</li><li>Written up as a full research report with literature review and limitations.</li></ul><div class="links"><a class="pill live" href="https://github.com/sirimanna2002/colombo-bus-fuel-shortage/blob/main/report/Graph_Theory_Assignment_Report.pdf">Read the report</a><a class="pill" href="https://github.com/sirimanna2002/colombo-bus-fuel-shortage">GitHub</a></div></div>
+</article>
+<article class="pc" data-cat="live ml">
+<div class="top"><span class="lab">HEALTHCARE / CLASSIFICATION</span><svg viewBox="0 0 300 100" aria-hidden="true"><path class="draw" pathLength="1" d="M0 58 H60 L72 58 L82 20 L95 92 L107 44 L116 58 H170 L182 58 L192 20 L205 92 L217 44 L226 58 H300"/></svg><div class="cap"><small>Risk prediction</small><b>Clinical Records</b></div></div>
+<div class="bd"><div class="row"><span class="cat">Machine Learning</span><span class="dt">Sep 2026</span></div>
+<h3>Heart Disease Risk Prediction<i aria-hidden="true">↗</i></h3><p class="subt">Clinical risk prediction web app</p><p class="desc">Predicts heart disease risk from clinical details such as chest pain type, cholesterol, blood pressure and ECG results.</p>
+<ul class="tags"><li>Python</li><li>scikit-learn</li><li>Pandas</li><li>Streamlit</li></ul><div class="ft"><span>View project details</span><button class="go" type="button" aria-label="Open details: Heart Disease Risk Prediction">→</button></div></div>
+<div class="detail" hidden><p class="res"><b>Key result:</b> Random Forest reached 83.6% accuracy (F1 83.9%) after removing duplicate records.</p><ul><li>Removed 723 duplicates from 1,025 records (302 unique patients) to avoid data leakage.</li><li>Compared Logistic Regression, Decision Tree and Random Forest.</li><li>Streamlit app with real-time prediction, a risk gauge and feature importance.</li></ul><div class="links"><a class="pill live" href="https://heart-disease-prediction-cfnc2dfexemcuoatjvdvrp.streamlit.app/">Live app</a><a class="pill" href="https://github.com/sirimanna2002/heart-disease-prediction">GitHub</a></div></div>
+</article>
+<article class="pc" data-cat="live ml">
+<div class="top"><span class="lab">RESPONSIBLE AI / COMPUTER VISION</span><svg viewBox="0 0 300 100" aria-hidden="true"><rect class="bar f" x="40" y="14" width="44" height="86"/><rect class="bar f v" x="92" y="58" width="44" height="42" opacity=".6"/><rect class="bar f" x="164" y="30" width="44" height="70"/><rect class="bar f v" x="216" y="48" width="44" height="52" opacity=".6"/></svg><div class="cap"><small>Bias mitigation</small><b>FairFace Age Groups</b></div></div>
+<div class="bd"><div class="row"><span class="cat">Deep Learning</span><span class="dt">May 2026</span></div>
+<h3>FairVision: Bias in Age Prediction<i aria-hidden="true">↗</i></h3><p class="subt">CNN age classifier with a fairness audit</p><p class="desc">A CNN built from scratch that predicts age group from face images, checked for bias across race and gender, then improved.</p>
+<ul class="tags"><li>PyTorch</li><li>CNN</li><li>FairFace</li><li>Streamlit</li></ul><div class="ft"><span>View project details</span><button class="go" type="button" aria-label="Open details: FairVision: Bias in Age Prediction">→</button></div></div>
+<div class="detail" hidden><p class="res"><b>Key result:</b> The race accuracy gap fell from 14.3 to 6.3 points.</p><ul><li>Built a CNN from scratch (no pretrained models) for 9 age groups on a 20,000-image FairFace subset, 43.2% baseline accuracy.</li><li>Class-weighted loss and oversampling cut the gender gap to 0.3 points and raised macro F1 from 0.29 to 0.36.</li><li>Streamlit app with face cropping, top-3 predictions and low-confidence warnings.</li></ul><div class="links"><a class="pill live" href="https://fairvision-demo-equyuahjjcnmz8ov6duzfm.streamlit.app/">Live app</a><a class="pill" href="https://github.com/sirimanna2002/fairvision-demo">GitHub</a></div></div>
+</article>
+</div>
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><div><small id="dc"></small><h3 id="dt"></h3></div><button class="x" type="button" aria-label="Close">×</button></div><div id="db"></div></dialog>
+</div></section>
 
-      <article class="card" data-cat="ml deploy">
-        <div class="band"><b>Health</b><span>Classification</span></div>
-        <div class="body">
-          <h3>Heart Disease Prediction</h3>
-          <p class="what">A model that predicts heart disease risk from patient health data.</p>
-          <ul class="tags"><li>Python</li><li>scikit-learn</li><li>Classification</li></ul>
-          <ul class="more" hidden>
-            <li>Explored the data, trained several models and compared them with standard metrics.</li>
-            <li>Full code and notebook are on GitHub.</li>
-          </ul>
-          <div class="actions">
-            <button class="toggle" type="button" aria-expanded="false">More details</button>
-            <a class="pill live" href="https://heart-disease-prediction-cfnc2dfexemcuoatjvdvrp.streamlit.app/">Live app</a>
-            <a class="pill" href="https://github.com/sirimanna2002/heart-disease-prediction">GitHub</a>
-          </div>
-        </div>
-      </article>
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<p class="sub">Tools and methods I have used in my projects.</p>
+<div class="skgrid">
+<div class="sk"><h3>Programming</h3><ul class="skills"><li>Python</li><li>SQL</li></ul></div>
+<div class="sk"><h3>Machine learning and AI</h3><ul class="skills"><li>Regression</li><li>Classification</li><li>Clustering</li><li>Deep learning (CNN)</li><li>NLP (BERT)</li><li>Model evaluation</li></ul></div>
+<div class="sk"><h3>Data</h3><ul class="skills"><li>Data cleaning</li><li>EDA</li><li>Feature engineering</li><li>Statistics</li><li>Network analysis</li></ul></div>
+<div class="sk"><h3>Libraries</h3><ul class="skills"><li>Pandas</li><li>NumPy</li><li>scikit-learn</li><li>PyTorch</li><li>Hugging Face</li><li>NetworkX</li><li>Matplotlib</li></ul></div>
+<div class="sk"><h3>Apps and deployment</h3><ul class="skills"><li>Streamlit</li><li>FastAPI</li><li>Railway</li><li>Hugging Face Hub</li></ul></div>
+<div class="sk"><h3>Tools</h3><ul class="skills"><li>Git and GitHub</li><li>Jupyter</li><li>Google Colab</li><li>VS Code</li><li>Power BI</li></ul></div>
+</div>
+</div></section>
 
-      <article class="card" data-cat="ml deploy">
-        <div class="band"><b>NLP</b><span>Sentiment analysis</span></div>
-        <div class="body">
-          <h3>Sentiment Analysis: Traditional ML vs BERT</h3>
-          <p class="what">Type a tweet and a fine-tuned BERT model tells you if it is positive or negative. The dashboard also compares BERT with three classic models.</p>
-          <ul class="tags"><li>Python</li><li>BERT</li><li>Hugging Face</li><li>scikit-learn</li><li>Streamlit</li></ul>
-          <ul class="more" hidden>
-            <li>Fine-tuned BERT on 50,000 Sentiment140 tweets: 83.1% accuracy and 83.8% F1 on 10,000 test tweets.</li>
-            <li>Best classic model (Logistic Regression with TF-IDF) scored 75.6% accuracy and 76.1% F1.</li>
-            <li>Dashboard shows model comparison, confusion matrix, misclassified tweets and live prediction. Many errors come from noisy automatic labels in the dataset.</li>
-         </ul>
-         <div class="actions">
-           <button class="toggle" type="button" aria-expanded="false">More details</button>
-           <a class="pill live" href="https://nlp-sentiment-analysis-bert-fahxl47vwczqc44iyxgizg.streamlit.app/">Live app</a>
-           <a class="pill" href="https://github.com/sirimanna2002/NLP-Sentiment-Analysis-BERT">GitHub</a>
-         </div>
-       </div>
-    </article>
-
-    </div>
-  </div></section>
-
-  <section id="process"><div class="wrap">
-    <h2>How I build a project</h2>
-    <p class="sub">The same four steps every time.</p>
-    <ol class="steps">
-      <li><strong>Clean the data</strong><span>Remove duplicates, outliers and errors so the model learns from good data.</span></li>
-      <li><strong>Train and test</strong><span>Compare models, check the results honestly, including where they are weak.</span></li>
-      <li><strong>Build the app</strong><span>Wrap the model in an API and a simple web page.</span></li>
-      <li><strong>Put it online</strong><span>Deploy it and document it on GitHub so anyone can try it.</span></li>
-    </ol>
-  </div></section>
-
-  <section id="about"><div class="wrap two">
-    <div>
-      <h2>About me</h2>
-      <p>I'm an undergraduate at Sabaragamuwa University of Sri Lanka, studying data science. I enjoy the full path of a project: finding data, cleaning it, training a model, then making it work as an app other people can open.</p>
-      <p>I'm still learning, and I build in public on GitHub so my progress is easy to see.</p>
-      <div class="cert"><strong>BSc Honours in Data Science</strong><span>Sabaragamuwa University of Sri Lanka, undergraduate</span></div>
-      <div class="cert"><strong>Certified AI and ML Engineer</strong><span>IJSE, November 2025 to April 2026</span></div>
-    </div>
-    <div>
-      <h2>Skills</h2>
-      <p class="sub">Tools I have used in my projects.</p>
-      <div class="sk"><h3>Machine learning</h3><ul class="skills"><li>Python</li><li>Pandas</li><li>scikit-learn</li><li>PyTorch</li><li>NLP</li><li>Hugging Face</li></ul></div>
-      <div class="sk"><h3>Data</h3><ul class="skills"><li>SQL</li><li>Power BI</li></ul></div>
-      <div class="sk"><h3>Apps and tools</h3><ul class="skills"><li>FastAPI</li><li>Streamlit</li><li>Git and GitHub</li></ul></div>
-    </div>
-  </div></section>
-
-  <section id="contact"><div class="wrap">
-    <div class="cta">
-      <h2>Let's work together</h2>
-      <p>I'm looking for a data science or machine learning internship. Send me a message and I'll reply soon.</p>
-      <div class="btns">
-        <!-- Replace with your real email -->
-        <a class="btn" href="mailto:nsirimanna25@gmail.com">Email me</a>
-        <a class="btn" href="https://www.linkedin.com/in/malsha-nethmini-vk/">LinkedIn</a>
-        <a class="btn" href="https://github.com/sirimanna2002">GitHub</a>
-      </div>
-    </div>
-  </div></section>
+<section id="contact"><div class="wrap">
+<div class="cta">
+<div><small>CONTACT</small><h2>Let's build something <em>together.</em></h2>
+<p>I'm looking for a data science or machine learning internship. If you have a role, a project or a question, send me a message and I'll reply soon.</p>
+<div class="btns"><a class="btn primary" href="mailto:nsirimanna25@gmail.com">Email me</a><a class="btn" href="Malsha_CV.pdf">Download CV</a></div></div>
+<div class="ways">
+<a class="way" href="mailto:nsirimanna25@gmail.com"><span class="ic"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>EMAIL</small><b>nsirimanna25@gmail.com</b></span><i aria-hidden="true">↗</i></a>
+<a class="way" href="https://www.linkedin.com/in/malsha-nethmini-vk/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg></span><span><small>LINKEDIN</small><b>linkedin.com/in/malsha-nethmini-vk</b></span><i aria-hidden="true">↗</i></a>
+<a class="way" href="https://github.com/sirimanna2002"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></span><span><small>GITHUB</small><b>github.com/sirimanna2002</b></span><i aria-hidden="true">↗</i></a>
+<a class="way" href="Malsha_CV.pdf"><span class="ic"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></span><span><small>RESUME</small><b>Download my CV (PDF)</b></span><i aria-hidden="true">↗</i></a>
+</div>
+</div>
+</div></section>
 </main>
-<footer><div class="wrap">Malsha Nethmini. Built with plain HTML and hosted on GitHub Pages.</div></footer>
 
 <script>
-var root=document.documentElement,tbtn=document.getElementById('theme');
-function isDark(){var t=root.getAttribute('data-theme');if(t)return t==='dark';return window.matchMedia('(prefers-color-scheme: dark)').matches}
-function label(){tbtn.textContent=isDark()?'Light mode':'Dark mode'}
-tbtn.addEventListener('click',function(){root.setAttribute('data-theme',isDark()?'light':'dark');label()});
-label();
-var chips=document.querySelectorAll('.filters button'),cards=document.querySelectorAll('.card');
-chips.forEach(function(b){b.addEventListener('click',function(){
-  chips.forEach(function(x){x.setAttribute('aria-pressed','false')});
-  b.setAttribute('aria-pressed','true');
-  var f=b.getAttribute('data-f');
-  cards.forEach(function(c){c.hidden=!(f==='all'||c.getAttribute('data-cat').split(' ').indexOf(f)>-1)});
-})});
-document.querySelectorAll('.toggle').forEach(function(t){t.addEventListener('click',function(){
-  var l=t.closest('.card').querySelector('.more'),o=l.hidden;
-  l.hidden=!o;t.setAttribute('aria-expanded',o);t.textContent=o?'Hide details':'More details';
-})});
-
+var root=document.documentElement,tb=document.getElementById('theme');
+function dark(){return root.getAttribute('data-theme')!=='light'}
+function lab(){tb.textContent=dark()?'Light mode':'Dark mode'}
+tb.onclick=function(){root.setAttribute('data-theme',dark()?'light':'dark');lab()};lab();
+var chips=document.querySelectorAll('.filters button'),items=document.querySelectorAll('.pc'),q=document.getElementById('q'),f='all';
+function apply(){var n=0,t=q.value.trim().toLowerCase();items.forEach(function(c){
+var ok=(f==='all'||c.dataset.cat.split(' ').indexOf(f)>-1)&&(!t||c.textContent.toLowerCase().indexOf(t)>-1);c.hidden=!ok;if(ok)n++});
+document.getElementById('cnt').textContent=('0'+n).slice(-2)}
+chips.forEach(function(b){b.onclick=function(){chips.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');f=b.dataset.f;apply()}});
+q.oninput=apply;
+var dlg=document.getElementById('dlg');
+function open(c){document.getElementById('dc').textContent=c.querySelector('.cat').textContent+' | '+c.querySelector('.dt').textContent;
+document.getElementById('dt').textContent=c.querySelector('h3').firstChild.textContent;
+document.getElementById('db').innerHTML=c.querySelector('.detail').innerHTML;
+if(dlg.showModal){dlg.showModal()}else{dlg.setAttribute('open','')}}
+items.forEach(function(c){c.onclick=function(e){if(!e.target.closest('a'))open(c)}});
+dlg.querySelector('.x').onclick=function(){dlg.close()};
+dlg.onclick=function(e){if(e.target===dlg)dlg.close()};
 if('IntersectionObserver' in window){
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
-  document.querySelectorAll('.card,.steps li,.cert,.sk,.cta').forEach(function(el){el.classList.add('reveal');io.observe(el)});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var el=e.target,i=Array.prototype.indexOf.call(items,el),w=i>-1?(i%3)*120:0;
+setTimeout(function(){el.classList.add('in')},w);io.unobserve(el)}})},{threshold:.12});
+document.querySelectorAll('.pc,.bring div,.facts,.sk,.cta,.way').forEach(function(el){el.classList.add('reveal');io.observe(el)});
+var links=document.querySelectorAll('nav ul a:not(.cv)'),so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('main section').forEach(function(x){so.observe(x)});
 }
 </script>
 </body>
